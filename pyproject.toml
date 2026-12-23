@@ -1,0 +1,16 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="reseller-profit-settler"
+version="0.1.0"
+description="Offline reseller/dropshipper profit settlement audit for Bangladesh F-commerce COD"
+readme="README.md"
+requires-python=">=3.9"
+license={text="MIT"}
+authors=[{name="Abu Samet Ibna Haque"}]
+dependencies=[]
+[project.scripts]
+reseller-profit-settler="reseller_profit_settler.cli:main"
+[tool.setuptools.packages.find]
+include=["reseller_profit_settler*"]
