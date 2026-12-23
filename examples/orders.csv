@@ -1,0 +1,6 @@
+order_id,reseller_id,reseller_name,product,selling_price,supplier_price,status,delivered_date,return_charge,extra_cost
+A1001,R01,Fictional Reseller One,Demo Kurti,1450,1050,delivered,2026-12-18,0,0
+A1002,R01,Fictional Reseller One,Demo Kurti,1450,1050,delivered,2026-12-22,0,0
+A1003,R01,Fictional Reseller One,Demo Shoes,1200,900,returned,,130,0
+A1004,R02,Fictional Reseller Two,Demo Bag,1800,1300,delivered,2026-12-17,0,50
+A1005,R02,Fictional Reseller Two,Demo Bag,1800,1300,shipped,,0,0
